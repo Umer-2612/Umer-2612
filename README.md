@@ -97,7 +97,7 @@ Right to work in Ireland (Stamp 1G).
 
 <p align="center"><b>How fast does a price change become searchable?</b></p>
 
-<p align="center">A benchmark of four ways to get price and stock changes into <b>OpenSearch 3.10.1</b> from <b>Kafka</b>: push full documents, push partial updates, pull-based ingestion, and pull with a separate priority lane. At a 200 ms refresh, the priority lane made hot changes searchable at <b>p99 284 ms</b>, against 1.4 to 2.2 s for the others. Partial updates were no fresher than full ones. One run per setup on a laptop.</p>
+<p align="center">A benchmark of four ways to get price and stock changes into <b>OpenSearch 3.10.1</b> from <b>Kafka</b>: push full documents, push partial updates, pull-based ingestion, and pull with a separate priority lane. At a 200 ms refresh, the priority lane made hot changes searchable at a median <b>p99 of 303 ms</b>, against 495 to 804 ms for the others. Partial updates were no fresher than full ones. Three runs per setup on a laptop.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
@@ -145,7 +145,7 @@ Right to work in Ireland (Stamp 1G).
 
 <p align="center"><b>Rollouts that don't knock every WebSocket client off at once.</b></p>
 
-<p align="center">A <b>Kubernetes controller</b> in Go that drains WebSocket sessions at a set pace while a Deployment rolls out. On kind with 2,000 clients, peak reconnects per second fell from <b>1,245 to 71</b> and abrupt closes from <b>873 to 0</b>. The rollout took 48 s instead of 16 s. One run of each.</p>
+<p align="center">A <b>Kubernetes controller</b> in Go that drains WebSocket sessions at a set pace while a Deployment rolls out. On kind with 2,000 clients, peak reconnects per second fell from <b>1,175 to 95</b> and abrupt closes from <b>922 to 0</b>, with the rollout taking 44 s instead of 15 s. When spot nodes get a reclaim notice, it closes every session cleanly before the deadline: peak reconnects fell from <b>1,464 to 20</b> with two nodes reclaimed. Medians of three runs.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white"/>
