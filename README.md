@@ -81,30 +81,106 @@ Right to work in Ireland (Stamp 1G).
 
 ## 🛰️ Featured projects
 
+<p align="center"><sub>Grouped by the kind of work. Most numbers come from a single run, and each repo explains how it measured them.</sub></p>
+
+<h3 align="center">Backend and search</h3>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center"><a href="https://github.com/Umer-2612/mcp-eval-gate">mcp-eval-gate</a></h3>
+<h3 align="center"><a href="https://github.com/Umer-2612/opensearch-freshness">opensearch-freshness</a></h3>
 
 <p align="center">
-<img src="https://img.shields.io/pypi/v/mcp-eval-gate?style=flat&color=39FF88&logo=pypi&logoColor=white" alt="PyPI version"/>
-<img src="https://img.shields.io/github/stars/Umer-2612/mcp-eval-gate?style=flat&color=39FF88&logo=github" alt="stars"/>
-<img src="https://img.shields.io/github/last-commit/Umer-2612/mcp-eval-gate?style=flat&color=39FF88" alt="last commit"/>
+<img src="https://img.shields.io/github/last-commit/Umer-2612/opensearch-freshness?style=flat&color=39FF88" alt="last commit"/>
 </p>
 
-<p align="center"><b>Tests the tools AI assistants rely on, and stops a release if they break.</b></p>
+<p align="center"><b>How fast does a price change become searchable?</b></p>
 
-<p align="center">A CI regression gate for <b>MCP servers</b>. It records what a server's tools return and fails the build when the output gets worse, even when the schema does not change. It found a <b>real bug in the official MCP filesystem server</b>. <code>pip install mcp-eval-gate</code></p>
+<p align="center">A benchmark of four ways to get price and stock changes into <b>OpenSearch 3.10.1</b> from <b>Kafka</b>: push full documents, push partial updates, pull-based ingestion, and pull with a separate priority lane. At a 200 ms refresh, the priority lane made hot changes searchable at <b>p99 284 ms</b>, against 1.4 to 2.2 s for the others. Partial updates were no fresher than full ones. One run per setup on a laptop.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP-000000?style=flat"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/>
-<a href="https://medium.com/@karachiwalaumer2612/mcp-server-testing-in-ci-the-bug-no-schema-check-can-see-39cfce248043"><img src="https://img.shields.io/badge/Medium_Write--up-000000?style=flat&logo=medium&logoColor=white" alt="Medium write-up"/></a>
+<img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white"/>
 </p>
 
 </td>
+<td width="50%" valign="top">
+
+<h3 align="center"><a href="https://github.com/Umer-2612/interview-platform">interview-platform</a></h3>
+
+<p align="center">
+<img src="https://img.shields.io/github/last-commit/Umer-2612/interview-platform?style=flat&color=39FF88" alt="last commit"/>
+</p>
+
+<p align="center"><b>A technical interview that needs one link and no account.</b></p>
+
+<p align="center">A monorepo with a <b>Next.js</b> dashboard and candidate portal, an <b>Express and Prisma</b> API on Postgres, and a proxy to a self-hosted <b>Judge0</b> that grades code. Hidden test cases never reach the browser. CI runs typecheck, tests and build for each package, and <code>docker compose up</code> starts the stack.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">Platform and DevOps</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center"><a href="https://github.com/Umer-2612/ebb">ebb</a></h3>
+
+<p align="center">
+<img src="https://img.shields.io/github/last-commit/Umer-2612/ebb?style=flat&color=39FF88" alt="last commit"/>
+</p>
+
+<p align="center"><b>Rollouts that don't knock every WebSocket client off at once.</b></p>
+
+<p align="center">A <b>Kubernetes controller</b> in Go that drains WebSocket sessions at a set pace while a Deployment rolls out. On kind with 2,000 clients, peak reconnects per second fell from <b>1,245 to 71</b> and abrupt closes from <b>873 to 0</b>. The rollout took 48 s instead of 16 s. One run of each.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/kubebuilder-326CE5?style=flat"/>
+<img src="https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center"><a href="https://github.com/Umer-2612/msc-devops-dissertation">Greening the Pipeline</a></h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/MSc_dissertation-ATU_Donegal-39FF88?style=flat" alt="MSc dissertation"/>
+</p>
+
+<p align="center"><b>Which CI/CD changes cut energy use?</b></p>
+
+<p align="center">My MSc research. I ran <b>720 GitHub Actions runs</b> across 5 open-source projects with Eco-CI energy measurement. Dependency caching cut CI energy by up to <b>33.85%</b> (Retrofit), merging workflows made no significant difference, and the same pipeline emitted <b>16.3 times</b> more carbon on Singapore's grid than on Norway's. Replication package included.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Eco--CI-39FF88?style=flat"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">ML and AI tooling</h3>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center"><a href="https://github.com/Umer-2612/realtime-transcribe">realtime-transcribe</a></h3>
@@ -114,38 +190,44 @@ Right to work in Ireland (Stamp 1G).
 <img src="https://img.shields.io/github/last-commit/Umer-2612/realtime-transcribe?style=flat&color=39FF88" alt="last commit"/>
 </p>
 
-<p align="center"><b>Turns speech into text, and knows when you've stopped talking.</b></p>
+<p align="center"><b>Live speech to text that knows when you've stopped talking.</b></p>
 
-<p align="center">Self-hosted <b>WebSocket speech-to-text</b>. It streams partial and final transcripts, and a <b>turn-detection model</b> decides when a speaker is done, so finished answers appear after 0.3 seconds of silence instead of waiting 1.5.</p>
+<p align="center">Self-hosted <b>WebSocket</b> speech to text on CPU. It streams partial and final transcripts, and after 300 ms of silence a small <b>turn-detection model</b> decides whether the speaker is done, so a finished answer does not always wait for the 1.5 s timer.</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/FunASR-FF6F00?style=flat"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white"/>
 <a href="https://medium.com/@karachiwalaumer2612/detecting-when-a-speaker-is-done-turn-detection-for-real-time-transcription-ef38a321765f"><img src="https://img.shields.io/badge/Medium_Write--up-000000?style=flat&logo=medium&logoColor=white" alt="Medium write-up"/></a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center"><a href="https://github.com/Umer-2612/mcp-eval-gate">mcp-eval-gate</a></h3>
+
+<p align="center">
+<img src="https://img.shields.io/pypi/v/mcp-eval-gate?style=flat&color=39FF88&logo=pypi&logoColor=white" alt="PyPI version"/>
+<img src="https://img.shields.io/github/stars/Umer-2612/mcp-eval-gate?style=flat&color=39FF88&logo=github" alt="stars"/>
+</p>
+
+<p align="center"><b>Fails the build when an MCP server's answers get worse.</b></p>
+
+<p align="center">A CI regression gate for <b>MCP servers</b>, on PyPI. It records what a server's tools return and fails the build when the output changes for the worse, even if the schema stays the same. It caught a <b>real bug in the official MCP filesystem server</b>. <code>pip install mcp-eval-gate</code></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=flat"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/>
+<a href="https://medium.com/@karachiwalaumer2612/mcp-server-testing-in-ci-the-bug-no-schema-check-can-see-39cfce248043"><img src="https://img.shields.io/badge/Medium_Write--up-000000?style=flat&logo=medium&logoColor=white" alt="Medium write-up"/></a>
 </p>
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
-<br/>
-
-| Project | What it is |
-|---|---|
-| [Interview Platform](https://github.com/Umer-2612/platform) | One-link hiring platform. A candidate gets a single **token-gated link and no account** for three rounds: timed DSA, an AI voice technical interview, and a VS Code bug-fix. In progress: 3 of 6 services built ([core-api](https://github.com/Umer-2612/core-api), [web-frontend](https://github.com/Umer-2612/web-frontend), [judge-service](https://github.com/Umer-2612/judge-service)) |
-| [Realtime Meeting Intelligence](https://github.com/Umer-2612/realtime-meeting-intelligence) | Bots that join **Zoom and Microsoft Teams** calls, capture raw audio and video, and stream it to a Python server for **live transcription and analysis**. Windows and Linux workloads on **AWS EKS** |
-| [Greening the Pipeline](https://github.com/Umer-2612/msc-devops-dissertation) | MSc DevOps research at ATU Donegal: measures the **carbon cost of CI/CD** across 5 open-source projects (HTTPie, got, Retrofit, resty, Gson) and compares which pipeline changes cut it most. Full replication package included |
-| [memory-core](https://github.com/Umer-2612/memory-core) | **FastAPI** service for long-term AI memory: semantic search on **pgvector** with free local embeddings, optional Claude integration |
-| [FedSC-Risk](https://github.com/Umer-2612/FedSC-Risk) | Federated learning with **differential privacy** (Flower, Opacus, PyTorch) for supply chain risk prediction |
-| [Restaurant platform (Australia)](https://github.com/Umer-2612/Restaurant-Api) | Backend API with **Stripe** payments and admin controls for a client restaurant site, on AWS EC2 with health checks and auto-restart |
-| [Vernacular Text Interpreter](https://github.com/Umer-2612/Cursor-Hackathon-Dublin) | Cursor Hackathon Dublin: turns Hinglish typed in English letters into Devanagari, meaning, intent and tone |
-| [umer-claude-skills](https://github.com/Umer-2612/umer-claude-skills) | My Claude Code skills for code review, git workflow and writing tone |
-
-</details>
+<p align="center"><sub>Also: <a href="https://github.com/Umer-2612/memory-core">memory-core</a>, a FastAPI service for long-term AI memory on pgvector, and <a href="https://github.com/Umer-2612/umer-claude-skills">umer-claude-skills</a>, my Claude Code skills for code review, git workflow and writing tone.</sub></p>
 
 ---
 
